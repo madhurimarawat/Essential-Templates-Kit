@@ -15,6 +15,8 @@ A simple system for keeping Gmail organized, with emails arranged into categorie
 
 ## 📑 Table of Contents
 
+> Each entry links to an explicit HTML anchor placed immediately above its matching heading. The IDs are defined below, so the links do not depend on automatic heading-slug generation.
+
 1. [🏷️ Understanding Labels](#1-understanding-labels)
 2. [📂 Gmail Label Structure](#2-gmail-label-structure)
 3. [⚙️ Creating Labels](#3-creating-labels)
@@ -55,6 +57,7 @@ A simple system for keeping Gmail organized, with emails arranged into categorie
 
 ---
 
+<a id="1-understanding-labels"></a>
 ## 1. 🏷️ Understanding Labels
 
 Labels categorize emails and make them easier to find later.
@@ -89,6 +92,7 @@ Labels categorize emails and make them easier to find later.
 
 ---
 
+<a id="2-gmail-label-structure"></a>
 ## 2. 📂 Gmail Label Structure
 
 The label hierarchy separates broad categories from more specific subcategories.
@@ -133,6 +137,7 @@ The label hierarchy separates broad categories from more specific subcategories.
 
 ---
 
+<a id="3-creating-labels"></a>
 ## 3. ⚙️ Creating Labels
 
 Labels can be created directly from Gmail's left sidebar.
@@ -177,6 +182,7 @@ Steps:
 
 ---
 
+<a id="4-organizing-emails"></a>
 ## 4. 📩 Organizing Emails
 
 Emails can be categorized and removed from Inbox without deleting them.
@@ -234,6 +240,7 @@ Emails can be categorized and removed from Inbox without deleting them.
 
 ---
 
+<a id="5-label-color-coding"></a>
 ## 5. 🎨 Label Color Coding
 
 Color coding makes categories easier to recognize without reading every label.
@@ -300,6 +307,7 @@ Gmail supports up to 100 custom color combinations.
 
 ---
 
+<a id="6-label-visibility-sidebar-management"></a>
 ## 6. 👁️ Label Visibility & Sidebar Management
 
 Label visibility controls which categories appear in the left sidebar and which labels appear beside emails.
@@ -335,6 +343,7 @@ Label visibility controls which categories appear in the left sidebar and which 
 
 ---
 
+<a id="7-gmail-general-settings"></a>
 ## 7. ⚙️ Gmail General Settings
 
 **Settings path:** Gmail → Settings ⚙️ → See all settings → General
@@ -343,6 +352,7 @@ The following settings cover language, email appearance, composing, notification
 
 After making changes, scroll to the bottom of the page and click **Save Changes**.
 
+<a id="71-language"></a>
 ### 7.1 Language
 
 **Gmail display language**
@@ -365,6 +375,7 @@ Other Google product language settings:
 
 [Change language settings](https://myaccount.google.com/language)
 
+<a id="72-maximum-page-size"></a>
 ### 7.2 Maximum Page Size
 
 Controls how many conversations appear on one page.
@@ -373,6 +384,7 @@ Controls how many conversations appear on one page.
 
 **Suggested setting:** 50 or 100 to organize more emails at once.
 
+<a id="73-undo-send"></a>
 ### 7.3 Undo Send
 
 Allows an email to be cancelled immediately after sending.
@@ -386,6 +398,7 @@ Allows an email to be cancelled immediately after sending.
 
 **Suggested setting:** 30 seconds for a longer opportunity to correct mistakes.
 
+<a id="74-default-reply-behavior"></a>
 ### 7.4 Default Reply Behavior
 
 Controls the default reply action.
@@ -395,6 +408,7 @@ Controls the default reply action.
 
 Choose the option that best matches normal email communication.
 
+<a id="75-hover-actions"></a>
 ### 7.5 Hover Actions
 
 Controls quick actions displayed when hovering over an email.
@@ -413,6 +427,7 @@ When enabled, quick actions include:
 
 **Suggested setting:** Enable for quicker Inbox management.
 
+<a id="76-send-and-archive"></a>
 ### 7.6 Send and Archive
 
 Controls whether the **Send & Archive** button appears while replying.
@@ -424,6 +439,7 @@ Controls whether the **Send & Archive** button appears while replying.
 
 **Suggested setting:** Show when conversations are regularly archived after replying.
 
+<a id="77-default-text-style"></a>
 ### 7.7 Default Text Style
 
 Controls the formatting of outgoing emails.
@@ -437,6 +453,7 @@ Customizable options:
 
 Use **Remove formatting** to reset the default text style.
 
+<a id="78-images"></a>
 ### 7.8 Images
 
 Controls how external images in emails are displayed.
@@ -450,6 +467,7 @@ The second option also disables dynamic email.
 
 [Google Help – External images](https://support.google.com/mail/answer/145919?hl=en)
 
+<a id="79-dynamic-email"></a>
 ### 7.9 Dynamic Email
 
 Controls whether supported dynamic email content is displayed.
@@ -465,6 +483,7 @@ Related links:
 
 [Google Help – Dynamic Email](https://support.google.com/mail/answer/9266768?hl=en)
 
+<a id="710-grammar"></a>
 ### 7.10 Grammar
 
 Controls grammar suggestions while composing emails.
@@ -474,6 +493,7 @@ Controls grammar suggestions while composing emails.
 - Grammar suggestions ON.
 - Grammar suggestions OFF.
 
+<a id="711-spelling"></a>
 ### 7.11 Spelling
 
 Controls spelling suggestions while composing emails.
@@ -483,6 +503,7 @@ Controls spelling suggestions while composing emails.
 - Spelling suggestions ON.
 - Spelling suggestions OFF.
 
+<a id="712-autocorrect"></a>
 ### 7.12 Autocorrect
 
 Controls automatic correction of typing errors.
@@ -492,6 +513,7 @@ Controls automatic correction of typing errors.
 - Autocorrect ON.
 - Autocorrect OFF.
 
+<a id="713-smart-compose"></a>
 ### 7.13 Smart Compose
 
 Provides writing suggestions while composing emails.
@@ -512,6 +534,7 @@ Provides writing suggestions while composing emails.
 
 Personalization uses writing style to provide more relevant suggestions.
 
+<a id="714-conversation-view"></a>
 ### 7.14 Conversation View
 
 Controls whether emails with the same subject are grouped together.
@@ -526,6 +549,7 @@ Controls whether emails with the same subject are grouped together.
 > [!NOTE]
 > With Conversation View enabled, applying a label to existing messages does not automatically apply it to new replies.
 
+<a id="715-nudges"></a>
 ### 7.15 Nudges
 
 Helps identify emails that may need attention.
@@ -537,6 +561,7 @@ Helps identify emails that may need attention.
 
 [Google Help – Nudges](https://support.google.com/mail/answer/6585?hl=en)
 
+<a id="716-smart-reply"></a>
 ### 7.16 Smart Reply
 
 Displays suggested replies when available.
@@ -546,6 +571,7 @@ Displays suggested replies when available.
 - Smart Reply ON.
 - Smart Reply OFF.
 
+<a id="717-smart-features"></a>
 ### 7.17 Smart Features
 
 **Turn on smart features in Gmail, Chat and Meet**
@@ -563,6 +589,7 @@ Controls personalization across Workspace and other Google products, including:
 
 [Google Help – Smart Features](https://support.google.com/mail/answer/10079371?hl=en)
 
+<a id="718-package-tracking"></a>
 ### 7.18 Package Tracking
 
 **Turn on package tracking**
@@ -571,6 +598,7 @@ Allows Gmail to display delivery updates using package tracking information shar
 
 [Google Help – Package Tracking](https://support.google.com/mail/answer/13073650?hl=en)
 
+<a id="719-desktop-notifications"></a>
 ### 7.19 Desktop Notifications
 
 Controls Gmail notifications on the computer.
@@ -585,6 +613,7 @@ Browser notification permission may also be required.
 
 [Google Help – Desktop Notifications](https://support.google.com/mail/answer/1075549?hl=en)
 
+<a id="720-stars"></a>
 ### 7.20 Stars
 
 Stars and symbols help identify important emails.
@@ -613,6 +642,7 @@ Stars and symbols help identify important emails.
 - Hover over a star to see its name.
 - Star names can also be used in Gmail search.
 
+<a id="721-keyboard-shortcuts"></a>
 ### 7.21 Keyboard Shortcuts
 
 Controls Gmail keyboard shortcuts.
@@ -624,6 +654,7 @@ Controls Gmail keyboard shortcuts.
 
 [Google Help – Keyboard Shortcuts](https://support.google.com/mail/answer/6594?hl=en)
 
+<a id="722-button-labels"></a>
 ### 7.22 Button Labels
 
 Controls how Gmail action buttons appear.
@@ -633,12 +664,14 @@ Controls how Gmail action buttons appear.
 - **Icons:** Display symbols.
 - **Text:** Display text labels.
 
+<a id="723-my-picture"></a>
 ### 7.23 My Picture
 
 Controls the Google profile picture displayed across Google services.
 
 [Change Google profile picture](https://myaccount.google.com/profile?authuser=0)
 
+<a id="724-create-contacts-for-auto-complete"></a>
 ### 7.24 Create Contacts for Auto-complete
 
 Controls how new email recipients are saved.
@@ -648,12 +681,14 @@ Controls how new email recipients are saved.
 - Automatically add new recipients to Other Contacts.
 - I'll add contacts myself.
 
+<a id="725-importance-signals-for-ads"></a>
 ### 7.25 Importance Signals for Ads
 
 Provides access to advertising preferences and controls.
 
 [Google Ads Settings](https://adssettings.google.com/authenticated)
 
+<a id="726-signature"></a>
 ### 7.26 Signature
 
 Controls the signature added to outgoing emails.
@@ -667,6 +702,7 @@ Different signatures can be created for different purposes.
 
 [Google Help – Signatures](https://support.google.com/mail/answer/8395?hl=en)
 
+<a id="727-personal-level-indicators"></a>
 ### 7.27 Personal Level Indicators
 
 Shows who an email was sent to.
@@ -683,6 +719,7 @@ Shows who an email was sent to.
 
 ---
 
+<a id="8-daily-gmail-maintenance"></a>
 ## 8. 🔄 Daily Gmail Maintenance
 
 A short daily routine keeps the Inbox organized after the initial setup.
@@ -711,6 +748,7 @@ A short daily routine keeps the Inbox organized after the initial setup.
 
 ---
 
+<a id="9-important-reminders"></a>
 ## 9. ⚠️ Important Reminders
 
 - **Labels are not separate copies:** One email can have multiple labels.
@@ -724,25 +762,33 @@ A short daily routine keeps the Inbox organized after the initial setup.
 
 ---
 
-## **10. 🔗 Useful Resources**
+<a id="10-useful-resources"></a>
+## 10. 🔗 Useful Resources
 
-### **Official Google Help**
+### Official Google Help
 
 1. [Create and manage Gmail labels](https://support.google.com/mail/answer/118708?hl=en&co=GENIE.Platform=Desktop)
-Explains how to create, nest, edit, delete, and color-code Gmail labels. Also covers applying labels to emails and controlling their visibility.
+
+   Explains how to create, nest, edit, delete, and color-code Gmail labels. Also covers applying labels to emails and controlling their visibility.
 
 2. [Organize and archive email](https://support.google.com/mail/answer/9259770?hl=en)
-Shows how to organize messages using labels, filters, stars, and snooze. Explains how to archive or remove emails to keep the inbox manageable.
+
+   Shows how to organize messages using labels, filters, stars, and snooze. Explains how to archive or remove emails to keep the inbox manageable.
 
 3. [Change Gmail settings](https://support.google.com/mail/answer/6562?hl=en)
-Provides instructions for accessing Gmail settings and customizing features such as signatures, notifications, Chat, and Meet. Includes the steps for saving changes.
+
+   Provides instructions for accessing Gmail settings and customizing features such as signatures, notifications, Chat, and Meet. Includes the steps for saving changes.
 
 4. [Gmail language settings](https://myaccount.google.com/language)
-Opens Google Account language preferences, where the display language for Google services can be managed. Useful when changing the language used across Gmail and other Google products.
-### **Other tutorials**
+
+   Opens Google Account language preferences, where the display language for Google services can be managed. Useful when changing the language used across Gmail and other Google products.
+
+### Other tutorials
 
 5. [Gmail Labels – Ablebits](https://www.ablebits.com/office-addins-blog/gmail-labels/)
-A detailed practical guide to creating, nesting, renaming, deleting, and organizing Gmail labels. Also covers filters, label colors, and ways to structure an inbox efficiently.
+
+   A detailed practical guide to creating, nesting, renaming, deleting, and organizing Gmail labels. Also covers filters, label colors, and ways to structure an inbox efficiently.
 
 6. [Color Code Labels in Gmail – wikiHow](https://www.wikihow.com/Color-Code-Labels-in-Gmail)
-A step-by-step visual tutorial for assigning colors to Gmail labels. Useful for understanding how to apply color coding and make important label groups easier to identify.
+
+   A step-by-step visual tutorial for assigning colors to Gmail labels. Useful for understanding how to apply color coding and make important label groups easier to identify.
