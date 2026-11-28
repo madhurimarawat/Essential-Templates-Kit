@@ -1,0 +1,96 @@
+# ==========================================
+# Essential Templates Kit
+# Jekyll + Merlot Theme
+# ==========================================
+
+# ------------------------------------------
+# Site Information
+# ------------------------------------------
+
+title: "Essential Templates Kit"
+tagline: "A collection of essential templates for developers"
+
+description: >-
+  A curated collection of essential templates to simplify
+  development workflows, boost productivity, and accelerate
+  project creation. Explore reusable templates, resources,
+  and starter kits for your development needs.
+
+# Website URL and repository path
+url: "https://madhurimarawat.github.io"
+baseurl: "/Essential-Templates-Kit"
+
+# ------------------------------------------
+# Author Information
+# ------------------------------------------
+
+author:
+  name: "Madhurima Rawat"
+
+# ------------------------------------------
+# Repository Information
+# ------------------------------------------
+
+repository: madhurimarawat/Essential-Templates-Kit
+
+# ------------------------------------------
+# Language and Localization
+# ------------------------------------------
+
+lang: en-US
+timezone: Asia/Kolkata
+
+# ------------------------------------------
+# Theme Configuration
+# ------------------------------------------
+
+theme: jekyll-theme-merlot
+
+# Display GitHub repository download links
+show_downloads: true
+
+# ------------------------------------------
+# SEO and Social Sharing
+# ------------------------------------------
+
+# Social sharing preview image
+image: "https://raw.githubusercontent.com/madhurimarawat/Essential-Templates-Kit/main/images/essential_templates_kit_illustration.PNG"
+
+# Author's GitHub profile
+social:
+  name: "Madhurima Rawat"
+  links:
+    - "https://github.com/madhurimarawat"
+
+# ------------------------------------------
+# Markdown and Code Highlighting
+# ------------------------------------------
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  syntax_highlighter: rouge
+
+# ------------------------------------------
+# Permalinks and Build Settings
+# ------------------------------------------
+
+permalink: pretty
+
+# ------------------------------------------
+# Files and Directories to Exclude
+# ------------------------------------------
+
+# These files will not be included in the generated website
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .github
+  - .gitignore
+  - LICENSE
+  - CONTRIBUTING.md
