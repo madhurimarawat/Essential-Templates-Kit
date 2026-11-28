@@ -183,15 +183,7 @@ Contributions, suggestions, and ideas for new templates are always welcome!
 
 ---
 
-## 👩‍💻 Author
-
-**Madhurima Rawat**
-
-Building useful + aesthetic things ✨
-
-### 🔗 Connect with Me
+## 🔗 Connect with Me
 
 - 💼 LinkedIn: [madhurima-rawat](https://www.linkedin.com/in/madhurima-rawat)
 - 📧 Email: [rawatmadhurima4@gmail.com](mailto:rawatmadhurima4@gmail.com)
-
-Open to collaboration, ideas, feedback, and creative projects. ✨
